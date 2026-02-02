@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+/* Reset the Vite default centering and font scaling */
+:root {
+  font-size: 16px; /* Prevents the giant text you see in screenshots */
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  display: block; /* Overrides Vite's 'place-items: center' */
+  background-color: #0f172a; /* Slate-900 */
+}
